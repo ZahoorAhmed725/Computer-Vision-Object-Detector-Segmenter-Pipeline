@@ -2,7 +2,7 @@
 
 Mini project (Artificial Intelligence Task 4): a real-time computer vision pipeline that extracts and tracks target contours in video using OpenCV and a pre-trained YOLOv8 model.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/Computer-Vision-Object-Detector-Segmenter-Pipeline/blob/main/Computer_Vision_Object_Detector_Frame_By_Frame_Segmenter_Pipeline.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ZahoorAhmed725/Computer-Vision-Object-Detector-Segmenter-Pipeline/blob/main/Computer_Vision_Object_Detector_Frame_By_Frame_Segmenter_Pipeline.ipynb)
 
 ![Demo](outputs/demo.gif)
 
@@ -97,4 +97,4 @@ Python, OpenCV, Ultralytics YOLOv8, PyTorch, NumPy, pandas, Matplotlib.
 
 ## License
 
-MIT  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ZahoorAhmed725/Computer-Vision-Object-Detector-Segmenter-Pipeline/blob/main/Computer_Vision_Object_Detector_Frame_By_Frame_Segmenter_Pipeline.ipynb)
+MIT   ZahoorAhmed725 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ZahoorAhmed725/Computer-Vision-Object-Detector-Segmenter-Pipeline/blob/main/Computer_Vision_Object_Detector_Frame_By_Frame_Segmenter_Pipeline.ipynb)
