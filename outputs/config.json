@@ -1,0 +1,24 @@
+{
+  "video_path": "input.mp4",
+  "out_dir": "outputs",
+  "max_frames": 300,
+  "panel_width": 640,
+  "yolo_weights": "yolov8n-seg.pt",
+  "yolo_conf": 0.35,
+  "yolo_imgsz": 640,
+  "target_classes": [
+    "person",
+    "car",
+    "bus",
+    "truck",
+    "bicycle",
+    "motorcycle"
+  ],
+  "blur_ksize": 5,
+  "adaptive_block": 35,
+  "adaptive_C": 7,
+  "min_area": 500,
+  "max_area": 60000,
+  "track_max_dist": 60,
+  "track_max_missing": 10
+}

@@ -1,0 +1,20 @@
+{
+  "frames": 300,
+  "device": "GPU",
+  "yolo_weights": "yolov8n-seg.pt",
+  "yolo_ms_mean": 11.496725686668015,
+  "yolo_ms_p95": 14.953449249986765,
+  "classical_ms_mean": 3.3972549700022605,
+  "total_ms_mean": 17.715363699997887,
+  "fps_mean": 58.72234059425694,
+  "fps_median": 58.19848230033537,
+  "detections_total": 102,
+  "detections_per_frame_mean": 0.34,
+  "conf_mean": 0.7617629372021731,
+  "contours_per_frame_mean": 4.8933333333333335,
+  "unique_contour_tracks": 17,
+  "class_totals": {
+    "person": 70,
+    "car": 32
+  }
+}
