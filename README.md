@@ -97,4 +97,4 @@ Python, OpenCV, Ultralytics YOLOv8, PyTorch, NumPy, pandas, Matplotlib.
 
 ## License
 
-MIT (see `LICENSE`; replace `YOUR NAME` with your name)
+MIT  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ZahoorAhmed725/Computer-Vision-Object-Detector-Segmenter-Pipeline/blob/main/Computer_Vision_Object_Detector_Frame_By_Frame_Segmenter_Pipeline.ipynb)
